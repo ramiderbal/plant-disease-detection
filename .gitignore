@@ -16,43 +16,59 @@ parts/
 sdist/
 var/
 wheels/
-pip-wheel-metadata/
-share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
 MANIFEST
 
 # Virtual Environment
-.venv/
+env/
 venv/
 ENV/
-env/
-.env
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# Database
-*.db
-
-# macOS
-.DS_Store
-.AppleDouble
-.LSOverride
+env.bak/
+venv.bak/
+.venv/
 
 # IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
 
-# Logs
-*.log
+# Jupyter Notebook
+.ipynb_checkpoints
 
-# Large data files (uncomment if you want to exclude training data)
-# data/
+# Machine Learning
+*.pkl
+*.pickle
+logs/
+checkpoints/
+wandb/
+
+# Database
+*.db-journal
+*.db-wal
+*.db-shm
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
 # Temporary files
 *.tmp
 *.temp
+*.log
