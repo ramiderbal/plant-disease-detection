@@ -71,4 +71,4 @@ Desktop.ini
 # Temporary files
 *.tmp
 *.temp
-*.log
+*.logmodels/*.h5
